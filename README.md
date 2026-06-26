@@ -58,3 +58,64 @@ LinkedIn
 7. Quality Standard
 
 We benchmark ourselves against the quality of work expected in enterprise People Analytics and HR consulting—not against typical portfolio projects.
+
+
+enterprise-people-intelligence-platform/
+│
+├── README.md
+├── LICENSE
+├── CONTRIBUTING.md
+├── CHANGELOG.md
+│
+├── docs/
+│   ├── 00_Project/
+│   │   ├── Project_Charter.md
+│   │   ├── Vision.md
+│   │   ├── Roadmap.md
+│   │   ├── Project_Constitution.md
+│   │
+│   ├── 01_Research/
+│   │   ├── R001_Enterprise_HR_Foundation.md
+│   │   ├── R002_Capability_Model.md
+│   │   ├── R003_Business_Entities.md
+│   │   ├── R004_HR_Relationships.md
+│   │   ├── R005_Employee_Lifecycle.md
+│   │   ├── R006_KPI_Architecture.md
+│   │   ├── R007_Data_Warehouse.md
+│   │   ├── R008_Governance.md
+│   │
+│   ├── 02_Architecture/
+│   │   ├── Business_Architecture.md
+│   │   ├── Information_Architecture.md
+│   │   ├── Data_Architecture.md
+│   │   ├── Analytics_Architecture.md
+│   │
+│   ├── 03_Governance/
+│   │   ├── Business_Glossary.md
+│   │   ├── KPI_Dictionary.md
+│   │   ├── Data_Dictionary.md
+│   │   ├── Decision_Register.md
+│   │
+│   └── images/
+│
+├── database/
+│   ├── bronze/
+│   ├── silver/
+│   ├── warehouse/
+│   ├── marts/
+│
+├── sql/
+│
+├── python/
+│
+├── powerbi/
+│
+├── datasets/
+│
+├── website/
+│
+├── youtube/
+│
+├── case_studies/
+│
+└── templates/
